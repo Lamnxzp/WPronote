@@ -16,7 +16,7 @@
   "packageManager": "pnpm@10.26.1",
   "dependencies": {
     "@blockshub/pawnote-lts": "^1.6.4",
-    "@inquirer/prompts": "^8.8.1"
+    "@inquirer/prompts": "^9.0.0"
   },
   "devDependencies": {
     "oxfmt": "^0.80.0",
